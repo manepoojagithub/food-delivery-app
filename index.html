@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Delivery App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <ul>
+    <li><a href="#" onclick="showPage('home')">Home</a></li>
+    <li><a href="#" onclick="showPage('about')">About</a></li>
+    <li><a href="#" onclick="showPage('dishes')">Order Now</a></li>
+    <li><a href="#" onclick="showPage('order')">Your Orders</a></li>
+    <li><a href="#" onclick="showPage('tracking')">Tracking</a></li>
+    <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="page">
+  <header class="hero">
+    <h1>Delicious Food Delivered Fast</h1>
+    <p>Order your favorite meals from local restaurants</p>
+    <button onclick="showPage('dishes')">Order Now</button>
+  </header>
+
+  <div class="featured-dishes">
+    <div class="dish-card" onclick="showPage('dishes')">
+      <img src="Images/Paneer_Butter_Masala_Biryani_Recipe_6_0d87febc90.avif">
+      <p>Paneer Butter Masala</p>
+    </div>
+    <div class="dish-card" onclick="showPage('dishes')">
+      <img src="Images/chicken-biryani.jpg">
+      <p>Chicken Biryani</p>
+    </div>
+    <div class="dish-card" onclick="showPage('dishes')">
+      <img src="Images/spicy_vegetable_pulao.webp">
+      <p>Veg Pulao</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="page">
+  <h2>About Us</h2>
+  <p>We provide fresh and tasty food from local restaurants. Fast delivery and best quality is our mission.</p>
+</section>
+
+<!-- DISHES (Order Now) -->
+<section id="dishes" class="page">
+  <h2>Select a Dish</h2>
+  <div class="dishes">
+    <div class="dish-card">
+      <img src="Images/Paneer_Butter_Masala_Biryani_Recipe_6_0d87febc90.avif">
+      <p>Paneer Butter Masala</p>
+      <p>₹250</p>
+      <div class="quantity">
+        <button onclick="changeQty(this, -1)">-</button>
+        <span>1</span>
+        <button onclick="changeQty(this, 1)">+</button>
+      </div>
+      <button onclick="addToOrder('Paneer Butter Masala', 250)">Add to Order</button>
+    </div>
+
+    <div class="dish-card">
+      <img src="Images/chicken-biryani.jpg">
+      <p>Chicken Biryani</p>
+      <p>₹300</p>
+      <div class="quantity">
+        <button onclick="changeQty(this, -1)">-</button>
+        <span>1</span>
+        <button onclick="changeQty(this, 1)">+</button>
+      </div>
+      <button onclick="addToOrder('Chicken Biryani', 300)">Add to Order</button>
+    </div>
+
+    <div class="dish-card">
+      <img src="Images/spicy_vegetable_pulao.webp">
+      <p>Veg Pulao</p>
+      <p>₹200</p>
+      <div class="quantity">
+        <button onclick="changeQty(this, -1)">-</button>
+        <span>1</span>
+        <button onclick="changeQty(this, 1)">+</button>
+      </div>
+      <button onclick="addToOrder('Veg Pulao', 200)">Add to Order</button>
+    </div>
+  </div>
+</section>
+
+<!-- ORDER LIST -->
+<section id="order" class="page">
+  <h2>Your Orders</h2>
+  <ul id="orderList"></ul>
+  <p><b>Total:</b> ₹<span id="totalPrice">0</span></p>
+</section>
+
+<!-- TRACKING -->
+<section id="tracking" class="page">
+  <h2>Tracking Orders</h2>
+  <ul id="trackingList"></ul>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="page">
+  <h2>Contact Us</h2>
+  <p>Email: support@fooddelivery.com</p>
+  <p>Phone: +91 9876543210</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Food Delivery. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
